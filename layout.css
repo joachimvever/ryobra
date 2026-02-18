@@ -1,0 +1,496 @@
+/* * {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+} */
+@font-face {
+  font-family: northern dracula;
+  src: url(fonts/NorthernDracula-Regular.woff);
+}
+.menu {
+  display: flex;
+  list-style-type: none;
+  list-style: none;
+  justify-content: space-around;
+  flex-direction: row;
+  flex-grow: 1;
+  text-align: center;
+  font-family: northern dracula;
+  font-weight: bold;
+  font-size: xx-large;
+  align-items: center;
+  /* text-decoration: line-through; */
+}
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+nav a {
+  color: whitesmoke !important;
+}
+nav a:hover {
+  background-color: whitesmoke;
+  color: #000000 !important;
+}
+a {
+  text-decoration: none;
+}
+.cta-btn {
+  outline: 1px solid #757575;
+  color: rgb(0, 0, 0);
+  padding: 10px 20px;
+  background-color: whitesmoke;
+  display: block;
+  text-decoration: line-through;
+  border: 5rem;
+  /* margin: auto; */
+  font-family: "Courier New", Courier, monospace;
+  text-align: center;
+}
+
+.cta-btn:hover {
+  color: whitesmoke;
+  background-color: rgb(17, 16, 16);
+}
+
+.twobones {
+  outline: 1px solid #757575;
+  color: rgb(0, 0, 0);
+  padding: 10px 20px;
+  background-color: whitesmoke;
+  display: block;
+  text-decoration: line-through;
+  border: 5rem;
+  /* margin: auto; */
+  font-family: "Courier New", Courier, monospace;
+  text-align: center;
+  align-items: center;
+  grid-column: 1;
+  grid-row: 1;
+}
+.twobones:hover {
+  color: whitesmoke;
+  background-color: rgb(17, 16, 16);
+  animation: blink 0.5s linear infinite;
+}
+@keyframes blink {
+  25% {
+    opacity: 0.5;
+  }
+  50% {
+    opacity: 0;
+  }
+  75% {
+    opacity: 0.5;
+  }
+
+  49% {
+    background-color: whitesmoke;
+    border: 3px solid #323131;
+  }
+  50%,
+  100% {
+    background-color: #000000;
+    border: 3px solid rgb(239, 255, 15);
+  }
+}
+
+.bodyy {
+  background-image: url(img/cube.gif);
+  display: grid;
+  place-items: center;
+  height: 100vh;
+}
+
+body {
+  background-image: url(img/backgr0und.jpg);
+}
+
+.bodyyy {
+  background-image: url(img/vhs.gif);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-attachment: fixed;
+  background-size: cover;
+}
+.gif1 {
+  width: 2000px;
+}
+.logo {
+  width: 100px;
+  margin: 0.5rem 0.5rem 0.5rem 0.5rem;
+  padding: 0.5;
+  height: 100px;
+}
+.logo:hover {
+  background-color: #ffffff;
+  border-radius: 5px;
+}
+
+h1 {
+  font-family: "Courier New", Courier, monospace;
+  text-decoration: line-through;
+  letter-spacing: 0.5rem;
+  color: whitesmoke;
+  text-align: center;
+  margin: 1.5rem 5rem 5rem 5rem;
+}
+
+h1:hover {
+  text-decoration: none;
+  transition: text-decoration 0.3.s;
+}
+
+h2,
+h3 {
+  font-family: "Courier New", Courier, monospace;
+  letter-spacing: 0.5rem;
+  color: whitesmoke;
+  text-align: center;
+}
+h3:hover {
+  text-decoration: none;
+  transition: text-decoration 0.3.s;
+}
+p {
+  font-family: "Courier New", Courier, monospace;
+  color: whitesmoke;
+  text-align: left;
+  /* margin: 2.5rem 5rem 5rem 5rem; */
+  max-width: 70ch;
+  text-align: center;
+  line-height: 1.5rem;
+  grid-row: 1;
+  font-size: 1.5rem;
+}
+
+.inlinebox:first-of-type {
+  grid-column: 2;
+  grid-row: 1;
+  justify-self: center;
+  color: whitesmoke;
+  background-color: #000000;
+  align-self: start;
+  width: 100%;
+}
+
+.inlinebox:last-of-type {
+  grid-column: 2;
+  grid-row: 2;
+  justify-self: center;
+  color: whitesmoke;
+  background-color: #000000;
+  text-decoration: none;
+  width: 100%;
+}
+.inlineboxx {
+  grid-column: 2;
+  grid-row: 2;
+  justify-self: center;
+  color: whitesmoke;
+  background-color: #000000;
+  text-decoration: none;
+  width: 100%;
+  line-height: 16;
+}
+
+.center {
+  display: grid;
+  place-items: center;
+  height: 100vh;
+}
+.centertwo {
+  display: grid;
+  margin: 0.5rem 0.5rem 0.5rem 0.5rem;
+  place-items: center;
+  height: 20vh;
+}
+.centertwo {
+  display: grid;
+  place-items: center;
+  height: 50vh;
+}
+.bone1 {
+  grid-column: 1;
+  justify-self: start;
+  display: block;
+  width: 270px;
+}
+.bone2 {
+  grid-column: 3;
+  justify-self: end;
+  display: block;
+  width: 270px;
+}
+.bone1:hover {
+  width: 300px;
+  display: block;
+  animation: blink 1s linear infinite;
+}
+@keyframes blink {
+  25% {
+    opacity: 0.5;
+  }
+  50% {
+    opacity: 0;
+  }
+  75% {
+    opacity: 0.5;
+  }
+
+  49% {
+    background-color: rgb(117, 209, 63);
+    border: 3px solid #e50000;
+  }
+  50%,
+  100% {
+    background-color: #e50000;
+    border: 3px solid rgb(117, 209, 63);
+  }
+}
+.bone2:hover {
+  width: 300px;
+  display: block;
+  animation: blink 1s linear infinite;
+}
+@keyframes blink {
+  25% {
+    opacity: 0.5;
+  }
+  50% {
+    opacity: 0;
+  }
+  75% {
+    opacity: 0.5;
+  }
+
+  49% {
+    background-color: rgb(117, 209, 63);
+    border: 3px solid #e50000;
+  }
+  50%,
+  100% {
+    background-color: #e50000;
+    border: 3px solid rgb(117, 209, 63);
+  }
+}
+
+.grid_1-1-1 {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 2rem;
+}
+
+.grid_1-1-1-1 {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+}
+
+.flexcol {
+  display: flex;
+  flex-wrap: wrap;
+  flex-direction: row;
+  justify-content: space-between;
+}
+/* .rightside {
+  grid-column: 2;
+  justify-self: center;
+  width: 150px;
+}
+
+.midside {
+  grid-column: 3;
+  justify-self: right;
+  width: 150px;
+} */
+
+/* @media (width>=600px) {
+     */
+
+/* .grid_2-1 {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    column-gap: 1em;
+  } */
+/* .grid_4-2-2 {
+    display: grid;
+    grid-template-columns: 4fr 2fr 2fr;
+  } */
+
+.onebones {
+  outline: 1px solid #757575;
+  color: rgb(0, 0, 0);
+  padding: 10px 20px;
+  background-color: whitesmoke;
+  display: block;
+  text-decoration: line-through;
+  border: 5rem;
+  margin: 1.5rem;
+  font-family: "Courier New", Courier, monospace;
+  grid-column: 1;
+  grid-row: 1;
+}
+
+.onebonestwo {
+  outline: 1px solid #757575;
+  color: rgb(0, 0, 0);
+  padding: 10px 20px;
+  background-color: whitesmoke;
+  display: block;
+  text-decoration: line-through;
+  border: 5rem;
+  margin: 0.5rem;
+  font-family: "Courier New", Courier, monospace;
+  grid-column: 1;
+  grid-row: 1;
+}
+
+.twobones {
+  outline: 1px solid #757575;
+  color: rgb(0, 0, 0);
+  background-color: whitesmoke;
+  display: block;
+  text-decoration: line-through;
+  border: 5rem;
+  margin: 1.5rem;
+  font-family: "Courier New", Courier, monospace;
+  grid-column: 2;
+  grid-row: 1;
+}
+
+.threebones {
+  outline: 1px solid #757575;
+  color: rgb(0, 0, 0);
+  padding: 10px 20px;
+  background-color: whitesmoke;
+  display: block;
+  text-decoration: line-through;
+  margin: 1.5rem;
+  font-family: "Courier New", Courier, monospace;
+  grid-column: 3;
+  grid-row: 1;
+}
+.fourbones {
+  outline: 1px solid #757575;
+  color: rgb(0, 0, 0);
+  padding: 10px 20px;
+  background-color: whitesmoke;
+  display: block;
+  text-decoration: line-through;
+  margin: 1.5rem;
+  font-family: "Courier New", Courier, monospace;
+  grid-column: 4;
+  grid-row: 1;
+}
+.onebones:hover {
+  color: whitesmoke;
+  background-color: rgb(17, 16, 16);
+}
+.onebonestwo:hover {
+  color: whitesmoke;
+  background-color: rgb(17, 16, 16);
+}
+.twobones:hover {
+  color: whitesmoke;
+  background-color: rgb(17, 16, 16);
+}
+
+.threebones:hover {
+  color: whitesmoke;
+  background-color: rgb(17, 16, 16);
+}
+.fourbones:hover {
+  color: whitesmoke;
+  background-color: rgb(17, 16, 16);
+}
+/* .borders {
+  color: rgb(0, 0, 0);
+  padding: 10px 20px;
+}
+.borders:hover {
+  color: black;
+  background-color: whitesmoke;
+} */
+.pepba:hover {
+  text-decoration: none;
+  transition: text-decoration 0.3.s;
+}
+.yolo {
+  text-decoration: line-through;
+}
+.yolo:hover {
+  text-decoration: none;
+  transition: text-decoration 0.3.s;
+}
+.yolo2 {
+  text-decoration: line-through;
+}
+.swap {
+  position: relative;
+  display: inline-block;
+}
+.swap .original {
+  transition: opacity 0.2s ease;
+}
+
+.swap:hover .original {
+  opacity: 0;
+}
+.swap:hover::after {
+  content: attr(data-tooltip);
+  position: absolute;
+  left: 0;
+  top: 0;
+  text-decoration: line-through;
+}
+.slider {
+  position: relative;
+  width: 400px;
+  height: 300px;
+  overflow: hidden;
+}
+
+.slider img {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  animation: fade 9s infinite;
+  opacity: 0;
+}
+
+.slider img:nth-child(1) {
+  animation-delay: 0s;
+}
+.slider img:nth-child(2) {
+  animation-delay: 3s;
+}
+.slider img:nth-child(3) {
+  animation-delay: 6s;
+}
+
+@keyframes fade {
+  0% {
+    opacity: 0;
+  }
+  5% {
+    opacity: 1;
+  }
+  30% {
+    opacity: 1;
+  }
+  35% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+
+.slider:hover {
+  width: 90%;
+  display: block;
+  transition: 0.4s ease;
+  border: solid whitesmoke;
+}
